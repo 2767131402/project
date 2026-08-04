@@ -1,0 +1,11 @@
+# 应用服务 WEB 访问端口
+server:
+  port: 8080
+
+notification:
+  enabled-channels: # 配置需要启用的渠道列表
+    - smsNotification
+    - emailNotification
+# 如果要支持短信+电话，就改成:
+# - smsNotification
+# - phoneNotification

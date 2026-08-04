@@ -15,7 +15,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController
-public class TestController {
+public class Test1Controller {
 
     @SensitiveMethod
     @GetMapping("/testCommon")
