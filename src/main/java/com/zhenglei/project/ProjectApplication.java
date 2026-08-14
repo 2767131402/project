@@ -2,8 +2,9 @@ package com.zhenglei.project;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.autoconfigure.quartz.QuartzAutoConfiguration;
 
-@SpringBootApplication
+@SpringBootApplication(exclude = QuartzAutoConfiguration.class)
 public class ProjectApplication {
 
     public static void main(String[] args) {
